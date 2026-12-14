@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { useStore } from './lib/progress';
 import { penScale } from './data/penSizes';
 import Home from './components/Home';
@@ -159,6 +160,7 @@ export default function App() {
     <>
       {view}
       {gateOverlay}
+      <Analytics />
     </>
   );
 }
